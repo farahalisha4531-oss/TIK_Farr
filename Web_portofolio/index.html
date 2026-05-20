@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membuat navigasi</title>
+    <style>
+        /* --- BAGIAN UTAMA --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Font lebih modern & ramah */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+
+            /* ========================================= */
+            /* 🎨 CARA GANTI BACKGROUND CUSTOM DI SINI 🎨 */
+            /* ========================================= */
+            /* 1. Masukkan file gambar background kamu ke folder yang sama dengan index.html ini */
+            /* 2. Ganti 'background-unyu.jpg' di bawah dengan nama file gambar kamu */
+            /* 3. Pastikan formatnya benar (misal: bg.png, wallpaper.jpg, dsb) */
+            
+            background-image: url('background-unyu.jpg'); /* Hapus baris ini jika ingin warna saja */
+            
+            /* Jika gambar tidak ada, pakai warna pastel lembut ini */
+            background-color: #fff0f5; /* Lavender Blush (Sangat unyu) */
+            
+            background-size: cover; /* Gambar menutupi seluruh layar */
+            background-position: center; /* Gambar di tengah */
+            background-attachment: fixed; /* Background tidak ikut scroll (opsional) */
+        }
+
+        /* --- NAVIGASI CUTE --- */
+        .menu-atas {
+            background-color: #EEF2F6; /* Putih transparan agar bg terlihat */
+            backdrop-filter: blur(5px); /* Efek blur kaca (kekinian) */
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(255, 182, 193, 0.3); /* Bayangan pink lembut */
+            border-bottom: 3px solid #ffb6c1; /* Garis bawah pink */
+        }
+        
+        .menu-atas a {
+            text-decoration: none;
+            color: #555;
+            font-weight: bold;
+            font-size: 1.1em;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border-radius: 20px; /* Bikin tombolnya membulat */
+            transition: all 0.3s ease; /* Efek gerak halus */
+            display: inline-block;
+        }
+
+        /* Efek Hover (Saat mouse di atas menu) */
+        .menu-atas a:hover {
+            background-color: #fea5b3; /* Pink pastel saat di-hover */
+            color: white;
+            transform: translateY(-3px) scale(1.05); /* Sedikit melompat ke atas */
+        }
+
+        /* --- KONTEN UTAMA --- */
+        .konten {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .kotak-selamat-datang {
+            background-color: rgba(255, 255, 255, 0.9); /* Putih bersih transparan */
+            padding: 40px;
+            border-radius: 30px; /* Sudut sangat membulat agar "unyu" */
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+            border: 2px solid #ffe4e1; /* Border tipis warna misty rose */
+        }
+
+        .kotak-selamat-datang h1 {
+            color: #fea5b3; /* Hot Pink tapi pastel */
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .kotak-selamat-datang p {
+            color: #777;
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+
+        /* Tombol Call-to-Action Unyu */
+        .btn-mulai {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background-color: #D0DBE6; /* Light Sky Blue */
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .btn-mulai:hover {
+            background-color: #fea5b3; /* Deep Sky Blue saat di-hover */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-atas">
+        <a href="index.html">Beranda</a>
+        <a href="biodata.html">Profil</a>
+        <a href="portfolio.html">Karya</a>
+        
+    
+    </div>
+
+    <div class="konten">
+        <div class="kotak-selamat-datang">
+            <h1>haihaii</h1>
+            
+            <p></p>
+            <a href="portfolio.html" class="btn-mulai">Lihat</a>
+        </div>
+    </div>
+
+</body>
+</html>
